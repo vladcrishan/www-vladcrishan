@@ -1,0 +1,63 @@
+@font-face {
+  font-family: Avenir-Light;
+  src: url(/fonts/Avenir-Light.ttf);
+}
+
+@font-face {
+  font-family: Avenir-Black;
+  src: url(/fonts/Avenir-Black.ttf);
+}
+
+body {
+  box-sizing: border-box;
+  max-width: 40rem;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  color: #555;
+  font-family: Avenir-Light, sans-serif;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+body.home {
+  display: grid;
+  align-content: center;
+}
+
+h1,
+h2,
+strong {
+  font-family: Avenir-Black, sans-serif;
+  font-weight: normal;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: #000;
+}
+
+footer {
+  margin-top: 1.5rem;
+}
+
+footer a {
+  margin-right: 1rem;
+}
